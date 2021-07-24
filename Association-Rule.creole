@@ -1,0 +1,4 @@
+Pymining 
+* itemmining
+* asscciatino rule
+* sequence pattern mining
